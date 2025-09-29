@@ -1,0 +1,366 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 300;
+    margin: 0 auto;
+    background-color: #ffffff;
+}
+header {
+  background:
+    linear-gradient(rgba(117, 117, 117, 0.493), rgba(0, 0, 0, 0.87)), 
+    url('sushi-con-aguacate-salmon-cangrejo-semillas-de-sesamo-y-salsa-de-soja.jpg');
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: 100%;
+  height: 700px;
+}
+
+
+nav {
+    width: 100%;
+    height: 100px;
+    background-color: rgba(0, 0, 0, 0.568);
+    margin-bottom: 20px;
+    position: fixed;
+    z-index: 2;
+}
+
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    margin-left: 15px;
+}
+
+nav ul li a:hover{
+    opacity: 0.6;
+}
+
+.wave{
+    margin-top: -300px;
+}
+
+/* a:visited{
+    color: #06b80f;
+} */
+
+a:active{
+    color: white;
+}
+
+/* desplegacion de nav */
+.foods{
+    padding: 0;
+    opacity: 0;
+    visibility: hidden;
+    width: 200px;
+    background-color: rgba(19,18,19,255);
+    position: absolute;
+
+}
+.menu:hover .foods{
+    opacity: 1;
+    height:150px;
+    visibility: visible;
+    z-index: 3;
+
+}
+/* .foods li{
+    width: 100%;
+height: 100%;
+} */
+.foods li{
+padding: 10px;
+}
+.foods li:hover{
+background-color: gray;
+padding: 10px;
+width: 170px;
+}
+
+.menu{
+    position: relative;
+    margin-right: 200px;
+}
+
+
+.img-logo{
+    width: 80px;
+    padding-top: 10px;
+    padding-left: 20px;
+    margin-left: 80px;
+}
+
+nav ul{
+    padding-top: 30px;
+    float: right;
+    border: 4px solid yellow;
+    background-color: yellow;
+}
+
+/* .foods{
+    width: 200px;
+    background-color: rgba(19,18,19,255);
+    z-index: 1;
+} */
+
+.banner{
+    max-width: 100%;
+}
+
+.featured{
+    width: 100%;
+    display: flex;
+}
+
+iframe{
+    margin-top: 20px;
+    padding: 2em;
+    /* overflow-y: visible; */
+}
+
+
+article{
+    margin: 20px 0;
+
+}
+
+
+.ft-articulo{
+    width: 800px;
+    text-align: center;
+    margin: 100px auto;
+}
+
+.ft-articulo hr{
+    border: 2px solid rgb(61, 7, 7);
+    width: 50px;
+}
+
+.ft-articulo h1{
+    font-size: 40px;
+}
+
+.ft-articulo p{
+    font-size: 20px;
+    line-height: 1.6; /* Aumenta el espacio entre las líneas dentro del párrafo */
+    opacity: 0.7;
+}
+
+iframe, .ft-articulo{
+    display: inline-block;
+}
+
+.ft-articulo .foodRussian{
+    color: black;
+}
+
+.sushiArticle{
+    width: 400px;
+}
+
+.boton-container{
+    text-align: center;
+    background-color: black;
+    width: 200px;
+    margin: 30px auto;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+} 
+
+.boton-container a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.boton {
+    padding: 15px;
+}
+
+
+.boton-container:hover{
+    background-color: rgb(121, 25, 25);
+    transform: scale(1.05);
+}
+
+.boton-container a:hover{
+    color: rgb(255, 255, 255);
+}
+
+.art-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 800px;
+}
+
+.art-image img{
+    max-width: 100%;
+    margin: 0;
+}
+
+.art-cont{
+    width: 740px;
+    margin: 0;
+}
+
+h2{
+    margin: 0;
+    border-bottom: solid thin black;
+}
+
+footer{
+    background-color: rgba(0, 0, 0, 0.904);
+    clear: both;
+    color: #fff;
+    line-height: 30px;
+    text-align: center;
+    padding: 45px;
+    height: 300px;
+}
+
+footer a{
+    color: #fff;
+    margin-top: 10px;
+}
+
+/* slider */
+
+#slider{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#slider img {
+    width: 100%;
+
+}
+
+#slider article{
+    display: flex;
+    padding: 0;
+    width: 400%;
+    animation: slider 20 infinite alternate ease-in-out;
+    position: relative;
+}
+
+#slider p{
+    width: 100%;
+    top: 200px;
+    font-size: 50px;
+    position: absolute;
+    left: 0;
+    color: #fff;
+}
+
+#slider h1{
+    width: 100%;
+    top: 200px;
+    font-size: 50px;
+    position: absolute;
+    left: 0;
+    color: #fff;
+}
+
+#imagenUno{
+    background-image: url(spaghetti-2931846_1920.jpg);
+    width: 100%;
+    height: 500px;
+}
+
+/* servicios */
+
+.servicios{
+    display: flex;
+    width:100%;
+    flex-wrap: wrap;
+}
+
+.servicios article{
+    border: 1px solid black;
+    width: 550px;
+    height: 200px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+#misionVision{
+    width: 100%;
+    height: 450px;
+}
+
+#misionVision article{
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+#misionVision img{
+    width: 500px;
+    height: auto;
+    padding: 30px;
+    border-bottom-left-radius: 100%;
+    padding-right: 0;
+    margin-right: 0;
+    /* position: absolute;
+    margin-left: 812px;
+    margin-top: -500px; */
+}
+
+#misionVision p{
+    margin: 100px ;
+    opacity: 0.6;
+    width: 700px;
+    font-size: 25px;
+}
+
+#misionVision h1{
+    position: absolute;
+    margin-left: 300px;
+    font-size: 30px;
+    font-style: italic;
+}
+
+
+/* revisara codigo bien */
+/* 
+.box {
+    width: 390px;
+    position: absolute;
+    margin-left: 640px;
+    margin-top: -300px;
+    transform: rotate(-90deg); 
+  --size: 50px;
+  --m: 0.5;
+  --p: calc(var(--m)*var(--size));
+  --R: calc(var(--size)*sqrt(var(--m)*var(--m) + 1));
+
+  mask:
+    radial-gradient(var(--R) at 50% calc(100% - (var(--size) + var(--p))), #000 99%, #0000 101%)
+      calc(50% - 2 * var(--size)) 0/calc(4 * var(--size)) 100%,
+    radial-gradient(var(--R) at 50% calc(100% + var(--p)), #0000 99%, #000 101%) 
+      50% calc(100% - var(--size)) / calc(4 * var(--size)) 100% repeat-x;
+  background: white;
+  height: 200px;
+} */
+
+/* form */
+.nostros{
+    padding: 30px;
+    margin: 10px;
+    background-color: black;
+    color: white;
+    font-size: 30px;
+}
+
+.rus{
+    height: 200px;
+    width: 300px;
+    margin-left: 40px;
+    margin-top: 250px;
+}
